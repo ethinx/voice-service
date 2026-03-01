@@ -1,0 +1,21 @@
+# Voice Service Requirements
+# Install with: pip install -r voice-requirements.txt
+
+# FastAPI and server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Whisper Turbo (STT)
+transformers>=4.35.0
+accelerate>=0.24.0
+datasets[audio]>=2.15.0
+torch>=2.1.0
+
+# Qwen3-TTS
+qwen-tts>=0.1.0
+soundfile>=0.12.1
+
+# Optional: Performance optimizations
+# flash-attn  # Uncomment if GPU supports FlashAttention 2
+# bitsandbytes  # For model quantization
